@@ -99,7 +99,7 @@ jobs:
           dependency-graph: generate-and-submit
           arguments: build
       - name: Push docker image to GAR
-        uses: nais/docker-build-push@v0
+        uses: nais/docker-build-push@v1
         env:
           ACTIONS_RUNTIME_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         id: docker-build-push
